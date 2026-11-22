@@ -143,14 +143,14 @@ CSS                      1 repo              █░░░░░░░░░░�
 <a href="https://github.com/Meghna-DAS">
     <img src="https://avatars.githubusercontent.com/u/55181652?u=5a98470282e26e8610d9551dfd6e2122a336a79f&v=4" alt="Meghna Das" width="60px" height="60px">
 </a>
+<a href="https://github.com/TGTGamer">
+    <img src="https://avatars.githubusercontent.com/u/11413796?v=4" alt="Jonathan S" width="60px" height="60px">
+</a>
 <a href="https://github.com/mecm1993">
     <img src="https://avatars.githubusercontent.com/u/8043309?v=4" alt="Manuel Cepeda" width="60px" height="60px">
 </a>
 <a href="https://github.com/BhuvaneshHingal">
     <img src="https://avatars.githubusercontent.com/u/58567847?u=a326a2c8d5dcd311130910db488f7732d24caf25&v=4" alt="Bhuvanesh Hingal" width="60px" height="60px">
-</a>
-<a href="https://github.com/TGTGamer">
-    <img src="https://avatars.githubusercontent.com/u/11413796?v=4" alt="Jonathan S" width="60px" height="60px">
 </a>
 <a href="https://github.com/ChoukseyKhushbu">
     <img src="https://avatars.githubusercontent.com/u/48558044?v=4" alt="Khushbu Chouksey" width="60px" height="60px">
